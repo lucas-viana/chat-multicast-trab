@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Compilados Java (compilacao manual com javac)
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Auxiliares
+_*.txt
+_*.java
